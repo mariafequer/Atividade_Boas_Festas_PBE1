@@ -1,0 +1,42 @@
+/* Cartão de Natal */
+
+.natal {
+    background-image:
+        linear-gradient(rgba(40, 0, 0, 0.35), rgba(40, 0, 0, 0.35)),
+        url("imagem.avif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    min-height: 450px;
+    padding: 80px 20px;
+    margin: 30px auto;
+
+    border: 3px solid #d4af57;
+    border-radius: 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.natal h2 {
+    color: #ffdf8a;
+    font-size: 42px;
+}
+
+.natal p {
+    color: white;
+    font-size: 18px;
+}
+
+.natal h3 {
+    color: #ffdf8a;
+    font-size: 26px;
+}
